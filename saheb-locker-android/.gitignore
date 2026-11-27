@@ -8,7 +8,6 @@ captures/
 .kotlin/
 release-keystore/
 keystore.properties
-gradle.properties
 *.keystore
 *.jks
 *.p12
