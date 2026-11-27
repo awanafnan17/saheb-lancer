@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Saheb Locker</string>
+
+    <!-- Shown in the system confirmation dialog if a user attempts to revoke
+         our admin grant on a non-DO device. DO grants cannot be revoked at
+         all, but Profile Owner / secondary user paths still hit this. -->
+    <string name="admin_disable_warning">
+        Disabling Saheb Locker will lock this device immediately. Contact your
+        administrator before continuing.
+    </string>
+
+    <!-- Heartbeat foreground notification (Step 4) -->
+    <string name="heartbeat_channel_name">Device monitoring</string>
+    <string name="heartbeat_channel_description">
+        Keeps your device protected and reports status to the administrator.
+    </string>
+    <string name="heartbeat_notification_title">Saheb Locker is active</string>
+    <string name="heartbeat_notification_text">Monitoring device status</string>
+
+    <!-- Locked screen (Step 5 part 2) -->
+    <string name="locked_screen_title">Device Locked</string>
+    <string name="locked_screen_default_reason">
+        This device has been locked by the administrator.
+    </string>
+    <string name="locked_screen_contact_message">
+        Please contact your administrator to restore access.
+    </string>
+</resources>

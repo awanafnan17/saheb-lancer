@@ -1,0 +1,16 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+captures/
+.cxx/
+.kotlin/
+release-keystore/
+keystore.properties
+gradle.properties
+*.keystore
+*.jks
+*.p12
+*.pem
+keystore_secrets.txt

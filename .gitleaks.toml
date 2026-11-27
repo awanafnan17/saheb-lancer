@@ -1,0 +1,8 @@
+title = "Saheb SecureLock Command gitleaks configuration"
+
+[allowlist]
+description = "Known synthetic credentials used only by automated tests"
+paths = [
+  '''emm-backend/tests/.*''',
+  '''saheb-locker-android/app/src/test/.*''',
+]

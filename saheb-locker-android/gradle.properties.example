@@ -1,0 +1,10 @@
+# Saheb Locker Android configuration example
+# Copy this file to gradle.properties, which is excluded from source control.
+
+SAHEB_BACKEND_URL=https://api.example.com/api/v1/
+STAGING_RELEASE=false
+
+SAHEB_UPLOAD_STORE_FILE=saheb-release.keystore
+SAHEB_UPLOAD_KEY_ALIAS=saheb
+SAHEB_UPLOAD_STORE_PASSWORD=replace-with-your-keystore-password
+SAHEB_UPLOAD_KEY_PASSWORD=replace-with-your-key-password

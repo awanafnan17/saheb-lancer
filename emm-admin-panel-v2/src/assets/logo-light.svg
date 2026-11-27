@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 48" fill="none">
+  <defs>
+    <linearGradient id="sgL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <linearGradient id="lgL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#BFDBFE"/>
+      <stop offset="100%" stop-color="#93C5FD"/>
+    </linearGradient>
+  </defs>
+  <!-- Shield body -->
+  <path d="M22 3L5 10v11c0 10.5 7.2 20.3 17 23 9.8-2.7 17-12.5 17-23V10L22 3z" fill="url(#sgL)"/>
+  <path d="M22 5L7 11.5v9.5c0 9.5 6.5 18.5 15 21 8.5-2.5 15-11.5 15-21v-9.5L22 5z" fill="white" opacity="0.12"/>
+  <path d="M22 5L7 11.5v9.5c0 9.5 6.5 18.5 15 21V5z" fill="white" opacity="0.08"/>
+  <!-- Lock body -->
+  <rect x="15.5" y="22" width="13" height="11" rx="2.5" fill="url(#lgL)"/>
+  <!-- Lock shackle -->
+  <path d="M18.5 22v-3.5a3.5 3.5 0 017 0V22" stroke="url(#lgL)" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <!-- Keyhole -->
+  <circle cx="22" cy="27.8" r="1.6" fill="#1E3A8A"/>
+  <rect x="21.4" y="27.8" width="1.2" height="2.8" rx="0.6" fill="#1E3A8A"/>
+  <!-- Text: Saheb -->
+  <text x="48" y="24" font-family="Inter, system-ui, sans-serif" font-size="19" font-weight="700" fill="#F1F5F9" letter-spacing="-0.5">Saheb</text>
+  <!-- Text: SECURELOCK -->
+  <text x="48" y="41" font-family="Inter, system-ui, sans-serif" font-size="9" font-weight="600" fill="#60A5FA" letter-spacing="1">SECURELOCK</text>
+</svg>

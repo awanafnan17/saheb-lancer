@@ -1,0 +1,14 @@
+{
+  "android.app.extra.PROVISIONING_DEVICE_ADMIN_COMPONENT_NAME": "com.saheb.locker/.device.LockerDeviceAdminReceiver",
+  "android.app.extra.PROVISIONING_DEVICE_ADMIN_PACKAGE_DOWNLOAD_LOCATION": "https://cdn.saheb.example.com/locker/v0.1.0/saheb-locker-release.apk",
+  "android.app.extra.PROVISIONING_DEVICE_ADMIN_SIGNATURE_CHECKSUM": "REPLACE_WITH_URL_SAFE_BASE64_OF_SHA256_OF_SIGNING_CERT",
+  "android.app.extra.PROVISIONING_SKIP_ENCRYPTION": false,
+  "android.app.extra.PROVISIONING_LEAVE_ALL_SYSTEM_APPS_ENABLED": true,
+  "android.app.extra.PROVISIONING_LOCALE": "en_US",
+  "android.app.extra.PROVISIONING_TIME_ZONE": "Asia/Kolkata",
+  "android.app.extra.PROVISIONING_ADMIN_EXTRAS_BUNDLE": {
+    "tenant_id": "default",
+    "enrollment_token": "REPLACE_WITH_ONE_TIME_JWT_FROM_BACKEND",
+    "backend_base_url": "https://api.saheb.example.com/api/v1/"
+  }
+}
